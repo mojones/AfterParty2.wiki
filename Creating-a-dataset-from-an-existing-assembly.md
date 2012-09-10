@@ -27,4 +27,14 @@ The assembly page has a number of tabs for carrying out various actions. We want
 
 AfterParty will now start processing the file and adding the contigs from your assembly. While this is happening, AfterParty displays a list of jobs so you can monitor the progress (large assemblies take quite a long time to process). The test dataset is very small, so the job will probably be finished almost as soon as the page loads. To see the results of upload the contigs, you can either hit the "back" button in your browser and reload the assembly page, or click "go to result" in the right-hand column of the **completed jobs** table.
 
+###take a look at your assembly
+
+Either way you will end up at the assembly page again, but this time it should look a bit more interesting. There's a small table of assembly stats on the right - if you're using the sample dataset you should have 17 contigs with a span of 13,641 bases. Below the assembly description is a row of buttons. **view contig set** will take you to the contig set page for the assembly, and let you view the contigs on a chart (see other tutorials for more details on this page). **search contigs** won't work yet, because you have not added any annotation. **BLAST contigs** does exactly what your would expect, as does **download contigs**. 
+
+At the bottom of the page is a table showing all the contigs in this assembly. These contig tables are found on several different pages in AfterParty. You can click the column headers to sort by name, length, quality or coverage, ascending or descending. You can adjust the number of contigs shown at one time using the dropdown menu on the top left and page through the list of contigs using the links at the bottom right. You can type in the search box to filter the contigs, but this will not do much right now because there is no annotation yet. Speaking of which...
+
+###add BLAST annotation
+
+To add BLAST annotation to your contigs, click the **generate BLAST annotation** button on the **Generate annotation** tab. You'll be taken to the list of running jobs again, but this time it will take quite a bit longer. The **progress** column tells you how many contigs have been BLASTed and how long you will have to wait. For the sample dataset, this should only be a few minutes, so wait until the job is finished, then go back to the assembly page. 
+
 
