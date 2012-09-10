@@ -37,4 +37,10 @@ At the bottom of the page is a table showing all the contigs in this assembly. T
 
 To add BLAST annotation to your contigs, click the **generate BLAST annotation** button on the **Generate annotation** tab. You'll be taken to the list of running jobs again, but this time it will take quite a bit longer. The **progress** column tells you how many contigs have been BLASTed and how long you will have to wait. For the sample dataset, this should only be a few minutes, so wait until the job is finished, then go back to the assembly page. 
 
+You will notice that the contig table looks a little bit more interesting. Some of the contigs (but not all!) have entries in the **annotation** column. If you click on the contig name in the first column (with the eye symbol) you will be taken to the overview page for that contig and see where the BLAST hits are. You can also type in the **search** box at the top right of the table to filter the contigs by annotation. Try typing "mitochondrial". 
 
+###add interproscan annotation
+
+To add InterProScan annotation to your contigs, just click the **generate InterProScan annotation** button. You'll probably have to wait a bit longer than you did for the BLASTs. Once the job is finished, go back and reload the assembly page. You'll see quite a lot more in the **annotation** column. 
+
+Congratulations, you are done! Now onto the fun stuff - [exploring a dataset](BrowsingAndSearchingDatasets).
