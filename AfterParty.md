@@ -6,7 +6,7 @@
 [Local installation guide on an existing machine](LocalInstall)
 
 ### For people who want to create datasets using AfterParty
-[Tutorial - creating a dataset from an existing assembly](CreateDatasetFromAssembly)
+[Tutorial - creating a dataset from an existing assembly](Creating-a-dataset-from-an-existing-assembly)
 
 [Tutorial - creating a dataset from raw reads](CreateDatasetFromReads)
 
