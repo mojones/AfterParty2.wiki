@@ -45,12 +45,16 @@ You should see the front page of the AfterParty instance. You are done!
 
 ## Further steps
 
-Change passwords : the default username / password combination is very insecure - if the machine is going to be visible on a network then it is strongly recommended that you change it. The postgresql database username and password is the same. If you change the database password, be sure to make the corresponding change in ~/afterparty.config.groovy
+**Change passwords** : the default username / password combination is very insecure - if the machine is going to be visible on a network then it is strongly recommended that you change it. The postgresql database username and password is the same. If you change the database password, be sure to make the corresponding change in ~/afterparty.config.groovy
 
-Update afterParty : the default branch of afterParty is under git version control. To update your VM, run
+**Update afterParty** : the default branch of afterParty is under git version control. To update your VM, run
 
     git pull
 
 from the afterparty/AfterParty2 directory
+
+**Set up google analytics**
+
+If you have a Google Analytics account, set the UID in /home/afterparty/afterparty.config.groovy
 
 
