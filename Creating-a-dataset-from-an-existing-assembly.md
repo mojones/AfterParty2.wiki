@@ -54,21 +54,48 @@ The assembly page has a number of tabs for carrying out various actions. We want
 
 You'll see a very simple file upload form with a **choose file** button. Click this button and select the .ace file that you downloaded earlier, then click the **upload and create contigs** button. 
 
-
+![pick an ACE file](http://i.imgur.com/GcFkwpD.png)
 
 AfterParty will now start processing the file and adding the contigs from your assembly. While this is happening, AfterParty displays a list of jobs so you can monitor the progress (large assemblies take quite a long time to process). The test dataset is very small, so the job will probably be finished almost as soon as the page loads. To see the results of upload the contigs, you can either hit the "back" button in your browser and reload the assembly page, or click "go to result" in the right-hand column of the **completed jobs** table.
 
+![background jobs](http://i.imgur.com/PGwb4Lf.png)
+
 ###Take a look at your assembly
 
-Either way you will end up at the assembly page again, but this time it should look a bit more interesting. There's a small table of assembly stats on the right - if you're using the sample dataset you should have 17 contigs with a span of 13,641 bases. Below the assembly description is a row of buttons. **view contig set** will take you to the contig set page for the assembly, and let you view the contigs on a chart (see other tutorials for more details on this page). **search contigs** won't work yet, because you have not added any annotation. **BLAST contigs** does exactly what your would expect, as does **download contigs**. 
+Either way you will end up at the assembly page again, but this time it should look a bit more interesting (if you used the back button, you might have to hit refresh to see the changes). There's a small table of assembly stats on the right - if you're using the sample dataset you should have 17 contigs with a span of 13,641 bases. Below the assembly description is a row of buttons.
 
-At the bottom of the page is a table showing all the contigs in this assembly. These contig tables are found on several different pages in AfterParty. You can click the column headers to sort by name, length, quality or coverage, ascending or descending. You can adjust the number of contigs shown at one time using the dropdown menu on the top left and page through the list of contigs using the links at the bottom right. You can type in the search box to filter the contigs, but this will not do much right now because there is no annotation yet. Speaking of which...
+![top of assembly page](http://i.imgur.com/lCmOvOw.png)
+
+ **view contig set** will take you to the contig set page for the assembly, and let you view the contigs on a chart (see other tutorials for more details on this page). **search contigs** won't work yet, because you have not added any annotation. **BLAST contigs** lets you paste in a sequence to be searched against your contigs, and **download contigs** will download them in FASTA format. 
+
+At the bottom of the page is a table showing all the contigs in this assembly. 
+
+![assembly contigs table](http://i.imgur.com/Fkedan6.png)
+
+These contig tables are found on several different pages in AfterParty. You can click the column headers to sort by name, length, quality or coverage, ascending or descending. You can adjust the number of contigs shown at one time using the dropdown menu on the top left and page through the list of contigs using the links at the bottom right. You can type in the search box to filter the contigs, but this will not do much right now because there is no annotation yet. Speaking of which...
 
 ###Add BLAST annotation
 
-To add BLAST annotation to your contigs, click the **generate BLAST annotation** button on the **Generate annotation** tab. You'll be taken to the list of running jobs again, but this time it will take quite a bit longer. The **progress** column tells you how many contigs have been BLASTed and how long you will have to wait. For the sample dataset, this should only be a few minutes, so wait until the job is finished, then go back to the assembly page. 
+To add BLAST annotation to your contigs, click the **generate BLAST annotation** button on the **Generate annotation** tab. 
 
-You will notice that the contig table looks a little bit more interesting. Some of the contigs (but not all!) have entries in the **annotation** column. If you click on the contig name in the first column (with the eye symbol) you will be taken to the overview page for that contig and see where the BLAST hits are. You can also type in the **search** box at the top right of the table to filter the contigs by annotation. Try typing "mitochondrial". 
+![generating annotation](http://i.imgur.com/z81l9jZ.png)
+
+You'll be taken to the list of running jobs again, but this time it will take quite a bit longer. The **progress** column tells you how many contigs have been BLASTed and how long you will have to wait. 
+
+![blast progress](http://i.imgur.com/LiheaW2.png)
+
+For the sample dataset, this should only be a few minutes, so wait until the job is finished, then go back to the assembly page. You will notice that the contig table looks a little bit more interesting. Some of the contigs (but not all!) have entries in the **annotation** column. 
+
+![contigs with annotation](http://i.imgur.com/bvEGLj4.png)
+
+If you click on the contig name in the first column (with the eye symbol) you will be taken to the overview page for that contig and see where the BLAST hits are. 
+
+![single contig](http://i.imgur.com/zSV9dYf.png)
+
+You can also type in the **search** box at the top right of the table to filter the contigs by annotation. Try typing "mitochondrial". 
+
+![filtering annotations](http://i.imgur.com/iNJ6T8G.png)
+
 
 ###Add interproscan annotation
 
