@@ -15,7 +15,14 @@ We will also assume that you have a username/password for a running AfterParty i
 
 Point your browser to the AfterParty instance you are using (e.g. `afterparty.bio.ed.ac.uk`) and click **login**. Enter your username and password on the login page and click the login button.
 
-Click **my studies** on the navigation bar at the top of the page and select **add new**. AfterParty will create a new study and display a green message at the top of the screen informing you of this fact. To dismiss the message, click the **x** at the right. When you are logged in, and looking at one of your own studies, you can edit the names and descriptions of most things. You will see a pencil icon next to things that you can edit. To edit the study name, just click on it and you'll get a text entry box. Type the new name (e.g. "my first study") and hit the **save** button. 
+![login form](http://i.imgur.com/ijFQA9V.png)
+
+Click **my studies** on the navigation bar at the top of the page and select **add new**. 
+
+![create a study](http://i.imgur.com/n18VHjb.png)
+
+
+AfterParty will create a new study and display a green message at the top of the screen informing you of this fact. To dismiss the message, click the **x** at the right. When you are logged in, and looking at one of your own studies, you can edit the names and descriptions of most things. You will see a pencil icon next to things that you can edit. To edit the study name, just click on it and you'll get a text entry box. Type the new name (e.g. "my first study") and hit the **save** button. 
 
 ###Create a compound sample and an assembly
 
