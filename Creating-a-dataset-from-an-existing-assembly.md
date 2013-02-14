@@ -24,9 +24,16 @@ Click **my studies** on the navigation bar at the top of the page and select **a
 
 AfterParty will create a new study and display a green message at the top of the screen informing you of this fact. To dismiss the message, click the **x** at the right. When you are logged in, and looking at one of your own studies, you can edit the names and descriptions of most things. You will see a pencil icon next to things that you can edit. To edit the study name, just click on it and you'll get a text entry box. Type the new name (e.g. "my first study") and hit the **save** button. 
 
+![editing a study name](http://i.imgur.com/LifHnfT.png)
+
 ###Create a compound sample and an assembly
 
-In AfterParty, all assemblies (and by extension, contigs) belong to a compound sample. This usually represents a species. To create a new compound sample, click the **add new compound sample" button. You'll be taken to the compound sample page and get a green message as before. Just like with the study you created, you can edit the name of the compound sample by clicking on it. Change the name to "L. sigmodontis" (assuming you're using the sample dataset).
+In AfterParty, all assemblies (and by extension, contigs) belong to a compound sample. This usually represents a species. To create a new compound sample, click the **add new compound sample" button. 
+
+![create a compound sample](http://i.imgur.com/oSOMEfJ.png)
+
+
+You'll be taken to the compound sample page and get a green message as before. Just like with the study you created, you can edit the name of the compound sample by clicking on it. Change the name to "L. sigmodontis" (assuming you're using the sample dataset).
 
 At this point, if you were adding raw sequence data you would need to create the rest of the metadata - **samples**, **experiments**, **runs**, etc. For this tutorial, however, we are not dealing with raw reads so we don't have to do that. Instead we want to create a new assembly. Click the **add new assembly** button, and when you get to the page for the new assembly, edit the name to something meaningful. 
 
