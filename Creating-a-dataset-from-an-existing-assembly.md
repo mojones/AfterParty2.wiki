@@ -35,11 +35,26 @@ In AfterParty, all assemblies (and by extension, contigs) belong to a compound s
 
 You'll be taken to the compound sample page and get a green message as before. Just like with the study you created, you can edit the name of the compound sample by clicking on it. Change the name to "L. sigmodontis" (assuming you're using the sample dataset).
 
-At this point, if you were adding raw sequence data you would need to create the rest of the metadata - **samples**, **experiments**, **runs**, etc. For this tutorial, however, we are not dealing with raw reads so we don't have to do that. Instead we want to create a new assembly. Click the **add new assembly** button, and when you get to the page for the new assembly, edit the name to something meaningful. 
+![rename compound sample](http://i.imgur.com/A2vRpOY.png)
+
+At this point, if you were adding raw sequence data you would need to create the rest of the metadata - **samples**, **experiments**, **runs**, etc. For this tutorial, however, we are not dealing with raw reads so we don't have to do that. Instead we want to create a new assembly. Click the **add new assembly** button
+
+![add new assembly](http://i.imgur.com/eE2T7JF.png)
+
+and when you get to the page for the new assembly, edit the name to something meaningful. 
+
+![edit assembly name](http://i.imgur.com/EUEHl3k.png)
+
 
 ###Upload contigs
 
-The assembly page has a number of tabs for carrying out various actions. We want to upload some contigs, so click the **upload contigs** tab and from the dropdown menu select **ACE**. You'll see a very simple file upload form with a **choose file** button. Click this button and select the .ace file that you downloaded earlier, then click the **upload and create contigs** button. 
+The assembly page has a number of tabs for carrying out various actions. We want to upload some contigs, so click the **upload contigs** tab and from the dropdown menu select **ACE**. 
+
+![uploading contigs](http://i.imgur.com/MtFCeem.png)
+
+You'll see a very simple file upload form with a **choose file** button. Click this button and select the .ace file that you downloaded earlier, then click the **upload and create contigs** button. 
+
+
 
 AfterParty will now start processing the file and adding the contigs from your assembly. While this is happening, AfterParty displays a list of jobs so you can monitor the progress (large assemblies take quite a long time to process). The test dataset is very small, so the job will probably be finished almost as soon as the page loads. To see the results of upload the contigs, you can either hit the "back" button in your browser and reload the assembly page, or click "go to result" in the right-hand column of the **completed jobs** table.
 
