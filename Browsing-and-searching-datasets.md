@@ -69,7 +69,7 @@ The top of the contig set page has the familiar elements: a row of action button
 
 ![contig set page](http://i.imgur.com/fKMnrZN.png)
 
-The bottom of the contig set page has an interactive chart showing different metrics. This bit of the page can take a long time to load, as it's transferring a lot of data. When the page first loads, it's set to show a histogram of contig length:
+The bottom of the contig set page has an interactive chart showing different metrics. This bit of the page can take a long time to load, as it's transferring a lot of data. **If possible, use the Google Chrome browser to view contig set pages - the javascript engine is far faster than other browsers.** When the page first loads, it's set to show a histogram of contig length:
 
 ![length chart](http://i.imgur.com/UspFKZM.png)
 
@@ -84,4 +84,29 @@ Or use the "Frequency scaling" button to switch the Y-axis from absolute number 
 Use the "x-axis displays" button to view histograms of a different metric e.g. GC content:
 
 ![length chart](http://i.imgur.com/Yp8xaVR.png)
+
+To zoom in on an interesting bit of the chart, use the "cursor function" button to switch to zoom mode then click and drag to select the bit of the chart you want to see. Use the red "reset zoom" button to see the whole chart again. Here's the portion of the length histogram chart from 0 to 1400 bases:
+
+![length chart](http://i.imgur.com/9D1jqrL.png)
+
+If you're browsing afterParty on a screen with a low resolution, you can use the "chart size" button to make the chart area smaller. Alternatively, if you have a big monitor and high resolution, you can make it bigger which makes it easier to see individual points. 
+
+As well as histograms, this page can also display scatter plots where each point is a contig. Use the "chart type" button to switch. Here's a scatter plot of the same contig set showing length vs GC:
+
+![length chart](http://i.imgur.com/znEZGYw.png)
+
+Mini-histograms are automatically drawn at the top and side. You can change the x and y axis independently using both log and linear scales. Hovering over a point on the chart shows a pop-up with detailed metrics for the contig:
+
+![length chart](http://i.imgur.com/CPhFn4B.png)
+
+and you can select an area to zoom in:
+
+![length chart](http://i.imgur.com/ZFqX3Cl.png)
+
+Once you've selected an area of the chart, you can create a new contig set from **only** the contigs inside that area. This allows you to easily create sets of contigs with certain properties (e.g. longer than 3000 bases, coverage greater than 20, GC content between 45% and 50%, etc. etc.) using the green "save as contig set" button.
+
+All charts can be filtered by minimum sequence length and minimum coverage using the text entry fields above the chart. 
+
+
+
 
