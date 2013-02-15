@@ -1,0 +1,43 @@
+Note: afterParty is under active development, so the current version may differ slightly from screenshots.
+
+# Studies, species and assemblies
+
+The highest level of organization for afterParty websites is the **study**. Most afterParty instances (e.g. the public-facing instance at afterparty.bio.ed.ac.uk) hold multiple studies. A study represents a collection of related transcriptomes, often from a number of related species. Each study contains one or more **compound samples**. A compound sample is often (but not necessarily) a species. Each species can have one or more assemblies. Here's a screenshot of the study page for a typical transcriptome derived from an RNA-seq experiment. This study has only a single species. 
+
+![an example study](http://i.imgur.com/4KQQTVl.png)
+
+Clicking on the species name takes us to the page for that species:
+
+![an example species](http://i.imgur.com/SyNgtvX.png)
+
+Several of the elements on this page are re-used throughout afterParty, so we will examine them in order from top to bottom.
+
+##breadcrumbs bar
+
+Most pages in afterParty have a bar like this at the top, which you can use to navigate around a dataset. Links go to pages higher up in the hierarchy
+![breadcrumbs](http://i.imgur.com/EThdGG0.png)
+
+##Action buttons for a set of contigs.
+
+A row of buttons which allow you to carry out different actions on the set of contigs belonging to this species. 
+
+![action buttons](http://i.imgur.com/pdX7qno.png)
+
+Clicking "View contig set" will take you to a page showing details of all contigs for this species (more on these pages later). Clicking "Search contigs" will bring up a search form which allows you to search the contig annotations for a search term.
+
+![search form](http://i.imgur.com/srIRh16.png)
+
+Enter your query in the box and press the "search" button. You can use boolean operators like & and |. You can also control the number of results returned - asking for more results usually takes a little bit longer. 
+
+Clicking "BLAST contigs" will bring up a form that allows you to paste in a sequence and carry out a BLAST search against the contigs for this species. 
+
+![blast form](http://i.imgur.com/UdJyEvc.png)
+
+Clicking "Download contigs" will download all the contigs for this species in FASTA format. 
+
+
+- a list of the samples for this species (in this example there are none)
+- a list of the assemblies for this species - a single assembly, in this case
+- a table showing the contigs for 
+
+
