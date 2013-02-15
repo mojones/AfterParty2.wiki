@@ -99,6 +99,12 @@ You can also type in the **search** box at the top right of the table to filter 
 
 ###Add interproscan annotation
 
-To add InterProScan annotation to your contigs, just click the **generate InterProScan annotation** button. You'll probably have to wait a bit longer than you did for the BLASTs. Once the job is finished, go back and reload the assembly page. You'll see quite a lot more in the **annotation** column. 
+To add InterProScan annotation to your contigs, just click the **generate InterProScan annotation** button. 
+
+![interproscan annotation](http://i.imgur.com/H6D1jZ2.png)
+
+You'll probably have to wait a bit longer than you did for the BLASTs. Once the job is finished, go back and reload the assembly page. You'll see quite a lot more in the **annotation** column. 
+
+![fully annotated contigs](http://i.imgur.com/1Ib1xbo.png)
 
 Congratulations, you are done! Now onto the fun stuff - [exploring a dataset](BrowsingAndSearchingDatasets).
