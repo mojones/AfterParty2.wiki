@@ -1,4 +1,7 @@
 #AfterParty Documentation
+Welcome to the documentation for afterParty, a lightweight transcriptome visualization and search tool. Look under the headings for the information you need. 
+
+Please send questions, bugs, feature requests etc. to martin.jones@ed.ac.uk
 
 ### For users who want to set up their own AfterParty instance
 [Local installation guide using a virtual machine](VMInstall)
