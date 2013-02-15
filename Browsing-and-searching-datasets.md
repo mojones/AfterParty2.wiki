@@ -47,3 +47,4 @@ A list of the assemblies for this species. This one has just a single assembly. 
 ##Contig table
 An interactive table showing a list of contigs - in this case, all the contigs belonging to this species. Contig tables appear on many of the pages in afterParty and they all behave the same way. 
 
+![contig table](http://i.imgur.com/mxmUomD.png)
