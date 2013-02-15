@@ -12,7 +12,7 @@ Clicking on the species name takes us to the page for that species:
 
 Several of the elements on this page are re-used throughout afterParty, so we will examine them in order from top to bottom.
 
-##breadcrumbs bar
+##Breadcrumbs bar
 
 Most pages in afterParty have a bar like this at the top, which you can use to navigate around a dataset. Links go to pages higher up in the hierarchy
 ![breadcrumbs](http://i.imgur.com/EThdGG0.png)
@@ -35,9 +35,17 @@ Clicking "BLAST contigs" will bring up a form that allows you to paste in a sequ
 
 Clicking "Download contigs" will download all the contigs for this species in FASTA format. 
 
+##Sample list
+A list of all the samples for this species - none in the case of this particular dataset.
 
-- a list of the samples for this species (in this example there are none)
-- a list of the assemblies for this species - a single assembly, in this case
-- a table showing the contigs for 
+##Assembly list
+A list of the assemblies for this species. This one has just a single assembly. Clicking on the assembly name will take you to the assembly page.
+
+![assembly list](http://i.imgur.com/gNNRkzt.png)
+
+##Contig table
+An interactive table showing a list of contigs - in this case, all the contigs belonging to this species. Contig tables appear on many of the pages in afterParty and they all behave the same way. 
+
+<img src="http://i.imgur.com/l9cOnWq.png" style="border:1px black solid;"/>
 
 
