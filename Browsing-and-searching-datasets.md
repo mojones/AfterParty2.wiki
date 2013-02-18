@@ -6,7 +6,8 @@ Links to help on individual pages:
 [The assembly page](#assembly)<br/>
 [The contig set page](#contigset)<br/>
 [Searching contig annotation](#searching)<br/>
-[BLASTing sequences against contigs](#blasting)
+[BLASTing sequences against contigs](#blasting)<br/>
+[Viewing details for a single contig](#contig)
 
 
 # <a id="studies"></a>Studies, species and assemblies
