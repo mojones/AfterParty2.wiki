@@ -1,6 +1,10 @@
 Note: afterParty is under active development, so the current version may differ slightly from screenshots.
 
-# Studies, species and assemblies
+Quick links:
+
+[Studies, species and assemblies](#studies)
+
+# <a id="studies"></a>Studies, species and assemblies
 
 The highest level of organization for afterParty websites is the **study**. Most afterParty instances (e.g. the public-facing instance at afterparty.bio.ed.ac.uk) hold multiple studies. A study represents a collection of related transcriptomes, often from a number of related species. Each study contains one or more **compound samples**. A compound sample is often (but not necessarily) a species. Each species can have one or more assemblies. Here's a screenshot of the study page for a typical transcriptome derived from an RNA-seq experiment. This study has only a single species. 
 
@@ -106,7 +110,6 @@ and you can select an area to zoom in:
 Once you've selected an area of the chart, you can create a new contig set from **only** the contigs inside that area. This allows you to easily create sets of contigs with certain properties (e.g. longer than 3000 bases, coverage greater than 20, GC content between 45% and 50%, etc. etc.) using the green "save as contig set" button.
 
 All charts can be filtered by minimum sequence length and minimum coverage using the text entry fields above the chart. 
-
 
 
 
