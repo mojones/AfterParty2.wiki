@@ -140,5 +140,12 @@ Past in your sequence and hit "submit sequence". The BLAST results page has a gr
 
 ![BLAST results](http://i.imgur.com/5HYLSvO.png)
 
+## <a id="contig"></a>Viewing details for a single contig
 
+Clicking on the name of a contig in any of the various contig tables that you will encounter in afterParty will take you to the detail page for that contig. This page shows all the metrics and annotation currently associated with the contig. 
 
+![Single contig](http://i.imgur.com/d5Ot2jI.png)
+
+The annotation diagram at the top has graphs of quality and coverage along the contig if they're available. Quality and coverage scores will generally only be available if the assembly was uploaded in ACE format - if the user who created the dataset you are looking at used FASTA format, then quality/coverage data will not be available. Quality scores follow the PHRED specification, see **Ewing B, Green P (1998) Base-calling of automated sequencer traces using phred. II. Error probabilities. Genome Res 8: 186-194.** for more details. 
+
+After the charts come diagrams showing the distribution of various types of annotation (BLAST hits to known sequences, protein domain families, and localization features). These annotations are also displayed in tables at the bottom of the page, which link out to relevant resources. 
