@@ -5,7 +5,8 @@ Links to help on individual pages:
 [Studies and species pages](#studies)<br/>
 [The assembly page](#assembly)<br/>
 [The contig set page](#contigset)<br/>
-[Searching contig annotation](#searching)
+[Searching contig annotation](#searching)<br/>
+[BLASTing sequences against contigs](#blasting)
 
 
 # <a id="studies"></a>Studies, species and assemblies
@@ -128,5 +129,16 @@ The search results page contains the usual contig table, showing just the contig
 ![search results](http://i.imgur.com/gUYBAO9.png)
 
 From here you can do all the usual things - page through the results, search within the results, click on a contig name to go to the contig details page, or save the set of search results as a new contig set. 
+
+## <a id="blasting"></a>BLASTing against contigs
+
+As well as searching contig annotation, you can search for contigs with similarity to a sequence of interest. You can BLAST against contigs using the same form as when you search. Just click the "BLAST contigs" button and you'll see the BLAST form:
+
+![search results](http://i.imgur.com/K6F3nzE.png)
+
+Past in your sequence and hit "submit sequence". The BLAST results page has a graphical view of the matching contigs, and a table. As you might expect by now, you can also save this set of contigs as a named set. 
+
+![BLAST results](http://i.imgur.com/5HYLSvO.png)
+
 
 
