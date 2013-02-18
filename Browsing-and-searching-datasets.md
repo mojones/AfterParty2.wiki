@@ -1,8 +1,12 @@
 Note: afterParty is under active development, so the current version may differ slightly from screenshots.
 
-Quick links:
+Links to help on individual pages:
 
-[Studies, species and assemblies](#studies)
+[Studies and species pages](#studies)<br/>
+[The assembly page](#assembly)<br/>
+[The contig set page](#contigset)<br/>
+[Searching contig annotation](#searching)
+
 
 # <a id="studies"></a>Studies, species and assemblies
 
@@ -57,7 +61,7 @@ An interactive table showing a list of contigs - in this case, all the contigs b
 
 The columns are fairly self-explanatory: contig name, length, mean quality and coverage (where available - this particular dataset doesn't have quality / coverage data so these fields all read 1) and GC content. The Annotation column contains a number of lines, each of which shows the highest-scoring annotation description of a particular type (BLAST, PFam, TIGRFam and Gene3D) along with the Evalue. Clicking on a contig name takes you to the contig detail page where you can see all annotations. You can use the pagination buttons on the bottom to page through the list of contigs and the column headers to sort (be patient!). You can type in the search box to quickly filter contigs be annotation (but if you want to carry out a more thorough search, use the search form as described above).
 
-##The assembly page
+##<a id="assembly"></a>The assembly page
 
 If we click on the name of the assembly in the assembly list, we'll end up on the assembly page, which looks very similar to the species page:
 
@@ -65,7 +69,7 @@ If we click on the name of the assembly in the assembly list, we'll end up on th
 
 There's a small table of summary statistics in the top right, but other than that it has more-or-less the same elements. Notice that there's one more layer in the breadcrumb bar. The action buttons and the contig table refer to all contigs in this assembly, but they behave exactly the same as on the species page. 
 
-##The Contig Set page
+##<a id="contigset"></a>The Contig Set page
 
 This is the page that lets you view one or more contig sets in detail. A contig set is just a collection of contigs within a study, so there are lots of ways to end up on one of these pages. We've already seen that there are per-species and per-assembly contig sets; but you can also create a contig set from the results of an annotation search (more on that below) or a BLAST search.
 
@@ -111,5 +115,18 @@ Once you've selected an area of the chart, you can create a new contig set from 
 
 All charts can be filtered by minimum sequence length and minimum coverage using the text entry fields above the chart. 
 
+## <a id="searching"></a>Searching contig annotation
+
+afterParty is designed so that you can search contig annotation from most places where it makes sense to do so. Anywhere you see the search form:
+
+![search form](http://i.imgur.com/I8pYjWm.png)
+
+you can search a set of contigs. Currently the search form appears on the Compound Sample, Assembly and Contig Set pages. If you select one or more of the Contig Sets listed at the bottom of the Study page, you can also search their contigs' annotation.
+
+The search results page contains the usual contig table, showing just the contigs that had matching annotation. 
+
+![search results](http://i.imgur.com/gUYBAO9.png)
+
+From here you can do all the usual things - page through the results, search within the results, click on a contig name to go to the contig details page, or save the set of search results as a new contig set. 
 
 
