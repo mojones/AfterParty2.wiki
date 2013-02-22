@@ -13,3 +13,7 @@ Please send questions, bugs, feature requests etc. to martin.jones@ed.ac.uk
 
 ### For people who want to explore existing datasets
 [Tutorial - browsing and search datasets](https://github.com/mojones/AfterParty2/wiki/Browsing-And-Searching-Datasets)
+
+### Other useful pages
+
+[Frequently Asked Questions](https://github.com/mojones/AfterParty2/wiki/faq)
