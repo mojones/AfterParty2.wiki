@@ -11,6 +11,7 @@ Please send questions, bugs, feature requests etc. to martin.jones@ed.ac.uk
 ### For people who want to create datasets using AfterParty
 [Tutorial - creating a dataset from an existing assembly](https://github.com/mojones/AfterParty2/wiki/Creating-a-dataset-from-an-existing-assembly)
 
+[Tutorial - using afterParty to create contigs from 454 data](https://github.com/mojones/AfterParty2/wiki/Creating-contigs-from-454-data)
 ### For people who want to explore existing datasets
 [Tutorial - browsing and search datasets](https://github.com/mojones/AfterParty2/wiki/Browsing-And-Searching-Datasets)
 
