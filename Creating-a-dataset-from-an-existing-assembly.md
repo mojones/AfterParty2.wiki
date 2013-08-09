@@ -5,6 +5,8 @@ http://www.youtube.com/watch?v=CkXL8ElpX4I
 ##Assumptions
 We will assume that you have already generated a set of assembled transcripts (hereafter, **contigs**) in either .ace or .fasta format. If you are creating a dataset for the first time we strongly recommend that you go through the process first using a test dataset in .ace format which you can download [here](https://raw.github.com/mojones/AfterParty2/master/sample_data/smallAssembly_out.ace).
 
+**Warning: if your operating system has a compression utility installed then it may try to use it to open .ace files. This is because the ace assembly format shares the .ace file extension with an obscure compression format. There is no need to actually open the .ace file for the purpose of this tutorial, but if you do want to view it, the best way is to open it manually in a text editor.**
+
 If you have a FASTA file of contigs, then the steps required will be exactly the same, but your contigs will not have quality/coverage estimates or read mapping data.
 
 We will also assume that you have a username/password for a running AfterParty instance. If you would like to try AfterParty but don't yet have an account, drop us an email to **martin.jones@ed.ac.uk** and we will create one for you on the public AfterParty server at `afterparty.bio.ed.ac.uk`
