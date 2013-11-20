@@ -8,7 +8,7 @@ The image is provided in Open Virtualization Application (OVA) Format in order t
 
 Download the OVA file:
 
-http://nematodes.org/downloads/software/afterparty/afterparty.ova
+http://nematodes.org/bioinformatics/afterparty/afterparty_export.ova
 
 Warning: this is a very large (23GB) file so it will take a while. 
 
@@ -56,5 +56,4 @@ from the afterparty/AfterParty2 directory
 **Set up google analytics**
 
 If you have a Google Analytics account, set the UID in /home/afterparty/afterparty.config.groovy
-
 
