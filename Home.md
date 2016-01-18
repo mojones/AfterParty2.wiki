@@ -1,3 +1,6 @@
+#Warning: unmaintained
+Afterparty is an unmaintained project; issues will currently not be fixed.
+
 #AfterParty Documentation
 Welcome to the documentation for afterParty, a lightweight transcriptome visualization and search tool. Look under the headings for the information you need. 
 
